@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>JS</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        gap: 40px;
+    }
+
+    .card {
+        background: white;
+        width: 350px;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+        margin-top: 0;
+    }
+
+    button {
+        background-color: #ff4d4d;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 20px;
+        color: white;
+        cursor: pointer;
+        margin-top: 15px;
+    }
+
+    button:hover {
+        background-color: #000000;
+    }
+
+    #hiddenText {
+        display: none;
+        margin-top: 15px;
+        padding: 10px;
+        background-color: #eaeaea;
+        border-radius: 20px;
+        text-align: center;
+    }
+
+    .label {
+        text-align: center;
+        margin-bottom: 10px;
+        font-weight: bold;
+        color: #777;
+    }
+</style>
+</head>
+<body>
+
+<div>
+    <div class="card">
+        <h2>บาร์เซโลน่า 3-2 เรอัล มาดริด :<br>ผงาดซูเปร์โกปาสมัยที่ 16</h2>
+
+        <p><strong>Description:</strong>ราฟินญ่า ทำสองประตู บาร์เซโลน่า ปราบอริร่วมแดนกระทิงอัด เรอัล มาดริด 3-2 ผงาดครองโทรฟี่รายการนี้สมัยที่ 16 พร้อมเป็นการชูแชมป์นี้สองปีติดต่อกัน</p>
+
+       
+            <p>จบเกม บาร์เซโลน่า ปราบอริร่วมแดนกระทิงอัด เรอัล มาดริด 3-2 ผงาดครองโทรฟี่รายการนี้สมัยที่ 16 พร้อมเป็นการชูแชมป์นี้สองปีติดต่อกัน</p>
+            
+        </ul>
+
+        <button id="toggleButton">Show Text</button>
+
+        <div id="hiddenText">
+            "Visca Barça i Visca Catalunya"
+        </div>
+
+        <p><strong>สนาม : คิง อับดุลลาห์ สปอร์ตส์ ซิตี้ (ซาอุดีอาระเบีย)<strong></p>
+    </div>
+</div>
+
+
+
+<script>
+    const button = document.getElementById("toggleButton");
+    const text = document.getElementById("hiddenText");
+
+    button.addEventListener("click", function () {
+        if (text.style.display === "none" || text.style.display === "") {
+            text.style.display = "block";
+            button.textContent = "Hide Text";
+        } else {
+            text.style.display = "none";
+            button.textContent = "Show Text";
+        }
+    });
+</script>
+
+</body>
+</html>
